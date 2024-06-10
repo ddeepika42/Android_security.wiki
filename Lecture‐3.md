@@ -31,8 +31,7 @@ Resources are external elements like strings, images, colors, dimensions, and la
 ### Manifest
 Essential for any Android application. It provides essential information about the app to the Android system, which the system must have before it can run any of the app's code.
 
-![image](https://github.com/ananthan05/Android-Security/assets/140697378/ad6a26be-c2b2-4983-87a3-3dee0c06c184)
-
+![image](https://github.com/ddeepika42/Android_security/assets/59677495/368f93e0-d864-4f00-9ba7-57eb6c76e1e7)
 
 # Permissions on Android
 
@@ -41,7 +40,7 @@ App permissions help support user privacy by protecting access to the following:
 - Restricted actions, such as connecting to a paired device and recording audio.
 
 ## Workflow for Using App Permissions
-![image](https://github.com/ddeepika42/Android_security/assets/59677495/368f93e0-d864-4f00-9ba7-57eb6c76e1e7)
+
 
 # Permissions on Android
 
