@@ -12,7 +12,9 @@ apktool d .\app-debug.apk -o test
 
 ![image](https://github.com/ananthan05/Android-Security/assets/140697378/a65b714b-c183-4e72-879d-9a2900f119d2)
 
-We observe that the testsample directory does not contain the classes.dex and resources.arsc files previously present in the ZIP file. We observe that there is a apktool.yml file created in the directory. We also observe that there is another AndroidManifest.xml in a new directory called original. We also observe that there is a new directory called smali which was decompiled from the classes.dex file present in the original APK ZIP archive.
+- We observe that the testsample directory does not contain the classes.dex and resources.arsc files previously present in the ZIP file. We observe that there is a apktool.yml file created in the directory. 
+
+- We also observe that there is another AndroidManifest.xml in a new directory called original. We also observe that there is a new directory called smali which was decompiled from the classes.dex file present in the original APK ZIP archive.
 
 ![image](https://github.com/ananthan05/Android-Security/assets/140697378/3c21832e-57a0-4f43-aafd-67080026c3b2)
 
