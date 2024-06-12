@@ -2,7 +2,7 @@
 
 Enter some values in the Edit Text field.
 
-![image](https://github.com/KVNuhman/Android-Security/assets/46161259/49f52f90-b8ee-4629-a826-2a3ade3329bb)
+![image](https://github.com/ddeepika42/Android_security/assets/59677495/b9a210db-2a7c-475a-9b7d-9fe52b554e51)
 
 By observing the `Main Activity`, it can be see that the particular functinality uses `SQL Injection Activity.class`
 
@@ -19,7 +19,7 @@ SELECT * FROM sqli user WHERE user ='1' OR 1=1--'
 
 The WHERE clause condition gets evaluated to FALSE or TRUE which is equivalent to TRUE, hence all the records in the database are displayed in the Toast message.
 
-![image](https://github.com/KVNuhman/Android-Security/assets/46161259/6c70e466-4e10-4e66-9556-aa3bedcac7cd)
+![image](https://github.com/ddeepika42/Android_security/assets/59677495/e36eb947-4c47-401d-86e1-75da28e3e332)
 
 ## 8. Input Validation Issues- Part 2
 
